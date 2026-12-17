@@ -47,6 +47,9 @@
   <!-- LegacyCheck: login window for leftover sub-addons that were folded
        into the core or dropped (NBK.REMOVED_MODULES in Core/Core.lua). -->
   <Script file="LegacyCheck\LegacyCheck.lua"/>
+  <!-- Farewell: Core-Only ends with 2.5.3 - a window once, then a chat
+       line at every login (Core-Only only, branch 2.x). -->
+  <Script file="Farewell\Farewell.lua"/>
   <!-- Seasonal: December snow on the main window's buttons, via the
        NerzorsUILib button decoration hook. -->
   <Script file="Seasonal\Seasonal.lua"/>

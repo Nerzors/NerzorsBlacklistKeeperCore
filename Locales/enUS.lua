@@ -380,3 +380,10 @@ L["Restore all"] = true
 L["Restored: %s"] = true
 L["Restored: %d"] = true
 L["%s is already on your blacklist."] = true
+
+L["NBK Core-Only ends"] = true
+L["This is the last version of NBK Core-Only. It gets no more updates."] = true
+L["NBK 3.0 is here: one download with all modules, and you can turn off every module you don't need. Your blacklist and settings come along."] = true
+L["To switch, remove NBK Core-Only in the CurseForge app (or on Wago) and install Nerzors Blacklist Keeper. All steps:"] = true
+L["Copy address"] = true
+L["NBK Core-Only gets no more updates. Switch to NBK 3.0, your list comes along: %s"] = true
